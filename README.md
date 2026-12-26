@@ -1,43 +1,66 @@
-# AI Learning Roadmap
+# AI Learning Roadmap — Beginner to Agentic AI
 
-A beginner-friendly, hands-on path from AI fundamentals to Generative AI, LLM applications, AI agents, Agentic AI and the Model Context Protocol (MCP).
+A structured, hands-on curriculum covering AI fundamentals, Generative AI, LLM engineering, embeddings, RAG, AI agents, Agentic AI, MCP and production AI engineering.
 
-## Open the roadmap
+## Open the website
 
-- **Roadmap website:** [Open the learning roadmap](https://manjunadh418.github.io/ai-learning-roadmap/) (available after GitHub Pages is enabled)
-- **Main page:** [index.html](./index.html)
+- **Published website:** https://manjunadh418.github.io/ai-learning-roadmap/ (available once GitHub Pages is enabled)
+- **Main roadmap:** [index.html](./index.html)
+
+## What's included
+
+The website contains 10 learning stages. Every stage includes:
+- Curated video courses and official documentation links.
+- A topic checklist to guide your study.
+- Practical assignments and tools to use.
+- An interactive knowledge assessment with scoring.
+- A practical assessment/project to complete before moving forward.
 
 ## Learning sequence
 
-1. AI fundamentals — AI, Machine Learning and Deep Learning.
-2. LLM fundamentals — tokens, context windows, embeddings, transformers and attention.
-3. Generative AI — prompting, system instructions, hallucinations and structured outputs.
-4. AI application development — Python, model APIs and JSON.
-5. RAG and retrieval — chunking, embeddings and vector search.
-6. AI agents and Agentic AI — tools, planning, memory, workflows and evaluation.
-7. MCP — hosts, clients, servers, tools, resources and prompts.
+| # | Stage | Suggested duration |
+|---|---|---:|
+| 1 | AI and Machine Learning Fundamentals | 2–3 weeks |
+| 2 | Generative AI and LLM Fundamentals | 2–3 weeks |
+| 3 | Python for AI Engineering | 3–4 weeks |
+| 4 | LLM Engineering and Prompt Engineering | 3–4 weeks |
+| 5 | Tokenization, Embeddings and Vector Databases | 3 weeks |
+| 6 | Retrieval-Augmented Generation (RAG) | 3–4 weeks |
+| 7 | AI Agents | 3–4 weeks |
+| 8 | Agentic AI and Multi-Agent Systems | 4–5 weeks |
+| 9 | Model Context Protocol (MCP) | 2–3 weeks |
+| 10 | Advanced AI Engineering and Production | 4–5 weeks |
 
-## Start with the beginner resources
+Estimated overall duration: 6–8 months at around 1–2 hours per day. Adjust based on your experience and practice time.
 
-1. [AI foundations for absolute beginners — find the freeCodeCamp video](https://www.youtube.com/results?search_query=freeCodeCamp+AI+Foundations+for+Absolute+Beginners)
-2. [Generative AI for Everyone — DeepLearning.AI](https://www.deeplearning.ai/courses/generative-ai-for-everyone/)
-3. [Large Language Models — 3Blue1Brown videos](https://www.youtube.com/@3blue1brown/search?query=large%20language%20models)
+## Learning method
 
-Complete these resources before starting the five practical assignments in the roadmap.
+For each stage:
 
-## Hands-on assignments
+1. Watch the lessons and read the linked documentation.
+2. Take notes and explain the concepts in your own words.
+3. Complete every hands-on assignment.
+4. Take the interactive assessment. Aim for at least 75%.
+5. Complete the practical assessment/project.
+6. Publish your work with a README, setup instructions and examples.
+7. Move to the next stage when you can explain and demonstrate the concepts.
 
-1. Train an image classifier with [Google Teachable Machine](https://teachablemachine.withgoogle.com/).
-2. Explore ML concepts with [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course).
-3. Build a first ML model with [Kaggle Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning).
-4. Experiment with prompt patterns in [ChatGPT](https://chatgpt.com/).
-5. Experiment with an LLM and structured outputs in [Google AI Studio](https://aistudio.google.com/).
+## Portfolio projects
 
-Then build the mini-project: an AI-powered document summarizer using Python and an LLM API.
+The roadmap guides you toward building:
+- Image classifier
+- Python LLM chatbot
+- Structured support-ticket classifier
+- Semantic search engine
+- RAG-powered document assistant
+- Tool-using AI research agent
+- Multi-agent DevOps incident assistant
+- Kubernetes MCP server
+- Production AI application with CI/CD and observability
 
 ## Progress tracking
 
-The checklist on the roadmap page uses browser local storage. Progress is saved in the browser and device where you tick the items; it is not synced to GitHub or across devices.
+The website's stage checklist saves progress in browser local storage on the device where it is used. It is not synced to GitHub or across browsers/devices. Quiz answers are scored in the page and are not submitted to a server.
 
 ## Run locally
 
@@ -45,8 +68,22 @@ Open `index.html` in a modern browser. No build tools or dependencies are requir
 
 ## Enable GitHub Pages
 
-To publish the page, open **Settings → Pages** in this repository, choose **Deploy from a branch**, select **main** and **/(root)**, then save. GitHub will publish the site at the URL shown in the Pages settings.
+To publish the website:
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**.
+4. Save. GitHub will publish the site at the URL shown in Pages settings.
+
+## Safety and good practices
+
+- Never commit API keys, credentials or sensitive documents.
+- Use sample or approved data when experimenting with LLM APIs.
+- Validate model outputs and tool arguments.
+- Use least-privilege permissions for agents and MCP servers.
+- Require human approval before consequential infrastructure or external actions.
+
+Some video links are YouTube search links so you can select a current tutorial that matches the topic. Course access, pricing and provider interfaces may change; check official sources for current details.
 
 ---
 
-Learn the concept → experiment → build a small project → explain what you learned. Avoid jumping into agent frameworks before understanding the fundamentals.
+**Learning principle:** Learn the concept → experiment → build → assess → document.

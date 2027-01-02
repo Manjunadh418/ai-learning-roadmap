@@ -1,20 +1,35 @@
 # 8-Week AI Beginner Study Schedule
 
-**Time:** 1 hour each weekday + 2 hours each weekend day = 9 hours/week.  
+**Time commitment:** 1 hour each weekday + 2 hours each weekend day = 9 hours/week.  
 **Duration:** 8 weeks / 72 planned hours.
 
-This schedule accompanies the [main roadmap](./README.md). Course links, detailed daily tasks, deliverables and safety guidance are maintained in the README.
+See the [main roadmap](./README.md) for the course catalogue with direct links, published durations, credential types and detailed daily tasks.
 
-| Week | Focus | Main course(s) | Weekly outcome |
-|---:|---|---|---|
-| 1 | AI foundations | OpenAI AI Foundations; Anthropic AI Fluency | Explain AI, ML, generative AI, LLMs and responsible use |
-| 2 | AI fluency and use cases | Google Skills; IBM Your Learning; Anthropic AI Fluency | Evaluate AI output and identify appropriate use cases |
-| 3 | AI coding assistant basics | Claude Code 101 | Explore a sample repository and review a small AI-generated change |
-| 4 | AI coding workflow | Claude Code in Action | Practice plan → code → test → review |
-| 5 | Agent fundamentals | Hugging Face Agents Course, Unit 0 | Explain the agent loop and design a simple agent |
-| 6 | Agent tools | Hugging Face Agents Course | Understand tool selection, arguments, outputs and errors |
-| 7 | Build a beginner agent | Hugging Face Agents Course | Build and test a bounded tool-using agent |
-| 8 | MCP fundamentals | Anthropic Introduction to MCP | Explain MCP architecture and design a read-only DevOps MCP server |
+## Course timeline
+
+| Course | Published duration | Recognition | Planned week(s) |
+|---|---:|---|---|
+| [Introduction to Generative AI — Google Skills](https://www.skills.google/course_templates/536?locale=en) | 45 min | Badge | 1 |
+| [AI Fluency: Framework & Foundations — Anthropic](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 4 hours | Badge | 1 |
+| [AI Foundations — OpenAI Academy](https://academy.openai.com/public/courses/ai-foundations-dnq5w) | 70 min | Completion credential | 1 |
+| [Artificial Intelligence Fundamentals — IBM SkillsBuild](https://skillsbuild.org/learning-catalog/university-catalog?q=Artificial%2BIntelligence%2BFundamentals) | 10+ hours | Digital credential | 2–3 |
+| [Claude Code 101 — Anthropic](https://academy.claude.com/courses/claude-code-101) | 1.5 hours | Badge | 3 |
+| [Claude Code in Action — Anthropic](https://academy.claude.com/courses/claude-code-in-action) | Not specified | Not specified | 4 |
+| [AI Agents Course — Hugging Face](https://huggingface.co/learn/agents-course/unit0/introduction) | 3–4 hrs/week | Certificate | 5–7 |
+| [Introduction to MCP — Anthropic](https://academy.claude.com/courses/introduction-to-model-context-protocol) | 1 hour | Badge | 8 |
+
+## Weekly overview
+
+| Week | Focus | Main outcome |
+|---:|---|---|
+| 1 | Google Generative AI, OpenAI AI Foundations, Anthropic AI Fluency | Explain AI basics and responsible use |
+| 2 | IBM AI Fundamentals | Build broader AI foundations |
+| 3 | Finish IBM; Claude Code 101 | Understand AI coding assistant basics |
+| 4 | Claude Code in Action | Practice plan → code → test → review |
+| 5 | Hugging Face Agents Course | Understand agent fundamentals |
+| 6 | Hugging Face Agents Course | Understand tool selection, arguments, outputs and errors |
+| 7 | Hugging Face Agents Course | Build and evaluate a beginner tool-using agent |
+| 8 | Anthropic MCP course | Explain MCP architecture and design a read-only DevOps MCP server |
 
 ## Weekly time pattern
 
@@ -28,15 +43,15 @@ This schedule accompanies the [main roadmap](./README.md). Course links, detaile
 | Saturday | 2 hrs | Course lessons and hands-on exercises |
 | Sunday | 2 hrs | Build, assess and document |
 
-## Weekly completion checklist
+## Completion checklist
 
-- [ ] Week 1 — AI foundations
-- [ ] Week 2 — AI fluency and use cases
-- [ ] Week 3 — Claude Code basics
+- [ ] Week 1 — AI foundations and fluency
+- [ ] Week 2 — IBM AI fundamentals
+- [ ] Week 3 — Complete IBM and start Claude Code
 - [ ] Week 4 — Claude Code in Action
 - [ ] Week 5 — Agent fundamentals
 - [ ] Week 6 — Agent tools
 - [ ] Week 7 — Beginner agent project
 - [ ] Week 8 — MCP fundamentals
 
-**Tip:** If a course section takes longer than expected, carry it into the next session. Understanding and practical experience matter more than finishing every video on a fixed date.
+**Pacing tip:** IBM's course is listed as 10+ hours, so it is spread across Weeks 2–3. Hugging Face recommends 3–4 hours per week, so it is spread across Weeks 5–7. The Claude Code in Action duration is not specified in the supplied course overview; Week 4 is a flexible course-and-practice block. If a course takes longer, carry it into the next session rather than rushing.
